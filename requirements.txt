@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+openpyxl
+requests
+mlxtend
+lifetimes
+nbclient
+nbformat
+networkx
+statsmodels
