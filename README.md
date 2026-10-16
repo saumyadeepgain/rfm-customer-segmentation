@@ -1,4 +1,4 @@
-# 🛍️ Master E-Commerce Intelligence, Customer Analytics & Applied Machine Learning
+# Master E-Commerce Intelligence, Customer Analytics & Applied Machine Learning
 
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
