@@ -37,3 +37,7 @@ python rfm_segmentation.py
 ```
 
 The script writes the profile table, model-selection curves and plots to `output/`. Results above use pandas 2.2.3 and scikit-learn 1.8.0. The [broader notebook study](RFM_Customer_Segmentation_Master.ipynb) includes additional models and uses [the full dependencies](requirements.txt). Its preprocessing and grouping choices can differ from this script.
+
+## Optional: validate segments through time
+
+The [temporal RFM audit](docs/temporal_validation.md) fits log scaling and K-means strictly before a historical cutoff, uses mature subsequent repeat-order outcomes, and reports transitions under the same frozen model, including baseline customers absent from the later lookback. The small synthetic case demonstrates cutoff guards, repeat semantics and the nearest-centroid margin diagnostic—not calibrated confidence or measured campaign lift. The original UCI customer profile metrics are unchanged.

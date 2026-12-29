@@ -1,0 +1,69 @@
+{
+  "method": "Fixed calendar lookback; fit baseline log1p/scaler/KMeans once; frozen follow-up assignments.",
+  "coverage_start_inclusive": "2026-01-01",
+  "observation_end_exclusive": "2026-07-01",
+  "baseline_cutoff_exclusive": "2026-04-01",
+  "followup_cutoff_exclusive": "2026-07-01",
+  "repeat_end_exclusive": "2026-05-01",
+  "lookback_days": 90,
+  "repeat_horizon_days": 30,
+  "k": 2,
+  "seed": 42,
+  "low_margin_threshold_illustrative": 0.15,
+  "baseline_customers": 20,
+  "followup_present_baseline_customers": 11,
+  "followup_absent_baseline_customers": 9,
+  "followup_new_to_lookback_customers": 3,
+  "same_segment_present_customers": 3,
+  "same_segment_rate_among_present": 0.2727272727272727,
+  "followup_low_margin_present_customers": 0,
+  "repeat_customers": 9,
+  "repeat_rate": 0.45,
+  "segments": [
+    {
+      "segment": "Segment 1",
+      "customers": 10,
+      "mean_recency_days": 4.0,
+      "mean_distinct_invoices": 5.0,
+      "mean_gross_spend": 363.0,
+      "median_geometric_margin": 0.9453505637362288,
+      "low_margin_customers": 0,
+      "repeat_customers": 7,
+      "repeat_rate": 0.7
+    },
+    {
+      "segment": "Segment 2",
+      "customers": 10,
+      "mean_recency_days": 70.6,
+      "mean_distinct_invoices": 1.3,
+      "mean_gross_spend": 10.9,
+      "median_geometric_margin": 0.913404584570484,
+      "low_margin_customers": 0,
+      "repeat_customers": 2,
+      "repeat_rate": 0.2
+    }
+  ],
+  "transition_matrix": {
+    "Segment 1": {
+      "Segment 1": 0,
+      "Segment 2": 8,
+      "Not in follow-up lookback": 2
+    },
+    "Segment 2": {
+      "Segment 1": 0,
+      "Segment 2": 3,
+      "Not in follow-up lookback": 7
+    }
+  },
+  "qa": {
+    "input_rows": 101,
+    "missing_identity_rows": 1,
+    "cancelled_rows": 1,
+    "invalid_date_rows": 1,
+    "nonpositive_or_invalid_value_rows": 2,
+    "invalid_gross_rows": 0,
+    "qualifying_rows": 96,
+    "qualifying_rows_outside_coverage": 1
+  },
+  "synthetic_fixture": true
+}
