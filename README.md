@@ -6,6 +6,12 @@
 
 ![Standardized recency, frequency and monetary value by customer group](docs/snake_plot.png)
 
+## OfferLab · Should we send an email?
+
+[Open the interactive case study](offerlab/README.md) · [Downloadable offline dashboard](offerlab/OfferLab.html) · [Read the decision memo](offerlab/DECISION.md)
+
+Customer segments suggest who might buy. A separate randomized experiment measures what changes because of a campaign. OfferLab uses 32,000 customers to choose one of three actions for each segment, then evaluates that rule on another 32,000. Change margin and contact cost to see when the choice changes. The direct comparison with a fixed campaign includes uncertainty.
+
 ## Customer profiles
 
 | Profile | Customers | Days since last purchase | Distinct invoices | Gross spend |
