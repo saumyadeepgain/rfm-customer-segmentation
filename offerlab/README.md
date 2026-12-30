@@ -2,7 +2,7 @@
 
 **Should a retailer personalize its next email campaign?** The simpler men's merchandise email has the largest estimated contribution in this historical experiment. The comparison with personalized targeting is too close to declare a winner.
 
-[Download the app from GitHub](OfferLab.html) · [Product decision and pilot](DECISION.md) · [Statistical engine](engine.js) · [Rebuild the evidence](build.py)
+[Try OfferLab in your browser](https://saumyadeep-gain.onrender.com/offerlab.html) · [Download the app from GitHub](OfferLab.html) · [Product decision and pilot](DECISION.md) · [Statistical engine](engine.js) · [Rebuild the evidence](build.py)
 
 On GitHub, select **Download raw file** on the HTML page. Open the saved file in a browser. The dashboard works offline, stores no customer rows and cannot send email. The work was developed with AI assistance.
 
