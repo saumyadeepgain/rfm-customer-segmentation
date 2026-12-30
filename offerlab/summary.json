@@ -1,0 +1,386 @@
+[
+  {
+    "train": [
+      {
+        "n": 1611,
+        "visits": 215,
+        "orders": 11,
+        "cents": 135006,
+        "squares": 3500597894
+      },
+      {
+        "n": 1625,
+        "visits": 332,
+        "orders": 25,
+        "cents": 275207,
+        "squares": 5144748541
+      },
+      {
+        "n": 1632,
+        "visits": 293,
+        "orders": 20,
+        "cents": 269946,
+        "squares": 5371241762
+      }
+    ],
+    "test": [
+      {
+        "n": 1623,
+        "visits": 222,
+        "orders": 10,
+        "cents": 79164,
+        "squares": 889227318
+      },
+      {
+        "n": 1631,
+        "visits": 354,
+        "orders": 14,
+        "cents": 157054,
+        "squares": 4665723022
+      },
+      {
+        "n": 1604,
+        "visits": 274,
+        "orders": 14,
+        "cents": 243585,
+        "squares": 6776591235
+      }
+    ]
+  },
+  {
+    "train": [
+      {
+        "n": 1533,
+        "visits": 113,
+        "orders": 5,
+        "cents": 38867,
+        "squares": 489189741
+      },
+      {
+        "n": 1506,
+        "visits": 204,
+        "orders": 5,
+        "cents": 64121,
+        "squares": 1335941389
+      },
+      {
+        "n": 1445,
+        "visits": 171,
+        "orders": 13,
+        "cents": 184519,
+        "squares": 4798521963
+      }
+    ],
+    "test": [
+      {
+        "n": 1537,
+        "visits": 120,
+        "orders": 6,
+        "cents": 61863,
+        "squares": 731121301
+      },
+      {
+        "n": 1504,
+        "visits": 225,
+        "orders": 17,
+        "cents": 207555,
+        "squares": 5064786875
+      },
+      {
+        "n": 1504,
+        "visits": 190,
+        "orders": 11,
+        "cents": 125827,
+        "squares": 1762718789
+      }
+    ]
+  },
+  {
+    "train": [
+      {
+        "n": 1333,
+        "visits": 236,
+        "orders": 17,
+        "cents": 187864,
+        "squares": 3860853176
+      },
+      {
+        "n": 1319,
+        "visits": 334,
+        "orders": 31,
+        "cents": 269803,
+        "squares": 4665888677
+      },
+      {
+        "n": 1313,
+        "visits": 261,
+        "orders": 7,
+        "cents": 60090,
+        "squares": 961150740
+      }
+    ],
+    "test": [
+      {
+        "n": 1253,
+        "visits": 226,
+        "orders": 20,
+        "cents": 221418,
+        "squares": 4341274810
+      },
+      {
+        "n": 1306,
+        "visits": 339,
+        "orders": 25,
+        "cents": 373199,
+        "squares": 11106123997
+      },
+      {
+        "n": 1301,
+        "visits": 264,
+        "orders": 15,
+        "cents": 141202,
+        "squares": 2866322938
+      }
+    ]
+  },
+  {
+    "train": [
+      {
+        "n": 1672,
+        "visits": 185,
+        "orders": 11,
+        "cents": 138163,
+        "squares": 3419080169
+      },
+      {
+        "n": 1636,
+        "visits": 362,
+        "orders": 29,
+        "cents": 308808,
+        "squares": 6255211224
+      },
+      {
+        "n": 1704,
+        "visits": 287,
+        "orders": 25,
+        "cents": 299612,
+        "squares": 6090002918
+      }
+    ],
+    "test": [
+      {
+        "n": 1642,
+        "visits": 212,
+        "orders": 13,
+        "cents": 86913,
+        "squares": 767399397
+      },
+      {
+        "n": 1615,
+        "visits": 361,
+        "orders": 25,
+        "cents": 302282,
+        "squares": 6745012662
+      },
+      {
+        "n": 1736,
+        "visits": 316,
+        "orders": 21,
+        "cents": 213083,
+        "squares": 4427715171
+      }
+    ]
+  },
+  {
+    "train": [
+      {
+        "n": 1553,
+        "visits": 149,
+        "orders": 8,
+        "cents": 110440,
+        "squares": 2536084602
+      },
+      {
+        "n": 1554,
+        "visits": 270,
+        "orders": 17,
+        "cents": 186739,
+        "squares": 4213357733
+      },
+      {
+        "n": 1542,
+        "visits": 232,
+        "orders": 13,
+        "cents": 129102,
+        "squares": 1653294708
+      }
+    ],
+    "test": [
+      {
+        "n": 1633,
+        "visits": 165,
+        "orders": 11,
+        "cents": 162781,
+        "squares": 3553665921
+      },
+      {
+        "n": 1550,
+        "visits": 254,
+        "orders": 9,
+        "cents": 90922,
+        "squares": 1087960454
+      },
+      {
+        "n": 1578,
+        "visits": 215,
+        "orders": 9,
+        "cents": 104872,
+        "squares": 2382749186
+      }
+    ]
+  },
+  {
+    "train": [
+      {
+        "n": 1479,
+        "visits": 51,
+        "orders": 0,
+        "cents": 0,
+        "squares": 0
+      },
+      {
+        "n": 1544,
+        "visits": 150,
+        "orders": 12,
+        "cents": 155285,
+        "squares": 3666161231
+      },
+      {
+        "n": 1532,
+        "visits": 116,
+        "orders": 6,
+        "cents": 73727,
+        "squares": 1862031755
+      }
+    ],
+    "test": [
+      {
+        "n": 1479,
+        "visits": 51,
+        "orders": 1,
+        "cents": 9850,
+        "squares": 97022500
+      },
+      {
+        "n": 1501,
+        "visits": 147,
+        "orders": 14,
+        "cents": 206878,
+        "squares": 5881559372
+      },
+      {
+        "n": 1524,
+        "visits": 145,
+        "orders": 12,
+        "cents": 157354,
+        "squares": 2878517754
+      }
+    ]
+  },
+  {
+    "train": [
+      {
+        "n": 790,
+        "visits": 93,
+        "orders": 2,
+        "cents": 32099,
+        "squares": 668455441
+      },
+      {
+        "n": 820,
+        "visits": 192,
+        "orders": 15,
+        "cents": 107945,
+        "squares": 1338024949
+      },
+      {
+        "n": 858,
+        "visits": 183,
+        "orders": 9,
+        "cents": 125045,
+        "squares": 3167844065
+      }
+    ],
+    "test": [
+      {
+        "n": 815,
+        "visits": 113,
+        "orders": 3,
+        "cents": 63728,
+        "squares": 1707563026
+      },
+      {
+        "n": 816,
+        "visits": 172,
+        "orders": 12,
+        "cents": 146425,
+        "squares": 2929611879
+      },
+      {
+        "n": 796,
+        "visits": 125,
+        "orders": 5,
+        "cents": 40942,
+        "squares": 475591148
+      }
+    ]
+  },
+  {
+    "train": [
+      {
+        "n": 656,
+        "visits": 56,
+        "orders": 2,
+        "cents": 6401,
+        "squares": 20567605
+      },
+      {
+        "n": 674,
+        "visits": 94,
+        "orders": 9,
+        "cents": 103173,
+        "squares": 1534481063
+      },
+      {
+        "n": 669,
+        "visits": 83,
+        "orders": 6,
+        "cents": 121562,
+        "squares": 3571002604
+      }
+    ],
+    "test": [
+      {
+        "n": 697,
+        "visits": 55,
+        "orders": 2,
+        "cents": 56276,
+        "squares": 2118400720
+      },
+      {
+        "n": 706,
+        "visits": 104,
+        "orders": 8,
+        "cents": 75773,
+        "squares": 1955651905
+      },
+      {
+        "n": 649,
+        "visits": 83,
+        "orders": 3,
+        "cents": 13343,
+        "squares": 69169027
+      }
+    ]
+  }
+]
