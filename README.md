@@ -6,6 +6,12 @@
 
 ![Standardized recency, frequency and monetary value by customer group](docs/snake_plot.png)
 
+## OfferLab · Should we send an email?
+
+[Open the interactive case study](offerlab/README.md) · [Downloadable offline dashboard](offerlab/OfferLab.html) · [Read the decision memo](offerlab/DECISION.md)
+
+Customer segments suggest who might buy. A separate randomized experiment measures what changes because of a campaign. OfferLab uses 32,000 customers to choose one of three actions for each segment, then evaluates that rule on another 32,000. Change margin and contact cost to see when the choice changes. The direct comparison with a fixed campaign includes uncertainty.
+
 ## Customer profiles
 
 | Profile | Customers | Days since last purchase | Distinct invoices | Gross spend |
@@ -37,3 +43,11 @@ python rfm_segmentation.py
 ```
 
 The script writes the profile table, model-selection curves and plots to `output/`. Results above use pandas 2.2.3 and scikit-learn 1.8.0. The [broader notebook study](RFM_Customer_Segmentation_Master.ipynb) includes additional models and uses [the full dependencies](requirements.txt). Its preprocessing and grouping choices can differ from this script.
+
+
+
+## Optional: validate segments through time
+
+The [temporal RFM audit](docs/temporal_validation.md) fits log scaling and K-means strictly before a historical cutoff, uses mature subsequent repeat-order outcomes, and reports transitions under the same frozen model, including baseline customers absent from the later lookback. The small synthetic case demonstrates cutoff guards, repeat semantics and the nearest-centroid margin diagnostic—not calibrated confidence or measured campaign lift. The original UCI customer profile metrics are unchanged.
+
+The three analyses use distinct scopes: UCI Online Retail historical profiles, a fictional temporal-validation fixture, and OfferLab grouped historical randomized-experiment evidence. No raw customer observations are included by these additions, no messages can be sent, and the modeled contributions are not observed profits or present-day campaign performance. See [OfferLab data rights and limitations](offerlab/README.md#reproduce).

@@ -1,0 +1,17 @@
+test_aggregate_output_no_raw_ids_and_strict_json (test_rfm_time_audit.TemporalAuditTest.test_aggregate_output_no_raw_ids_and_strict_json) ... ok
+test_cutoff_and_lookback_boundaries_include_start_exclude_cutoff (test_rfm_time_audit.TemporalAuditTest.test_cutoff_and_lookback_boundaries_include_start_exclude_cutoff) ... ok
+test_deterministic_under_reordered_input (test_rfm_time_audit.TemporalAuditTest.test_deterministic_under_reordered_input) ... ok
+test_distinct_invoices_multiple_lines_and_no_input_mutation (test_rfm_time_audit.TemporalAuditTest.test_distinct_invoices_multiple_lines_and_no_input_mutation) ... ok
+test_exact_synthetic_outcomes_and_matrix_cover_baseline (test_rfm_time_audit.TemporalAuditTest.test_exact_synthetic_outcomes_and_matrix_cover_baseline) ... ok
+test_future_input_changes_do_not_change_baseline_fit (test_rfm_time_audit.TemporalAuditTest.test_future_input_changes_do_not_change_baseline_fit) ... ok
+test_invalid_headers_and_timezone_data_rejected (test_rfm_time_audit.TemporalAuditTest.test_invalid_headers_and_timezone_data_rejected) ... ok
+test_invalid_rows_excluded_and_diagnostics_reconcile (test_rfm_time_audit.TemporalAuditTest.test_invalid_rows_excluded_and_diagnostics_reconcile) ... ok
+test_margin_is_bounded_and_frozen_assignments_not_refit (test_rfm_time_audit.TemporalAuditTest.test_margin_is_bounded_and_frozen_assignments_not_refit) ... ok
+test_observation_coverage_and_maturity_guards (test_rfm_time_audit.TemporalAuditTest.test_observation_coverage_and_maturity_guards) ... ok
+test_poor_baseline_and_empty_later_cohort (test_rfm_time_audit.TemporalAuditTest.test_poor_baseline_and_empty_later_cohort) ... ok
+test_repeat_excludes_old_invoice_continuation_and_horizon_end (test_rfm_time_audit.TemporalAuditTest.test_repeat_excludes_old_invoice_continuation_and_horizon_end) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.451s
+
+OK
