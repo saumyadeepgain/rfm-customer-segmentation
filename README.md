@@ -1,5 +1,9 @@
 # Customer segmentation with RFM and K-means
 
+[**Explore the two customer profiles**](https://saumyadeep-gain.onrender.com/rfm.html) · [60-day repeat purchase analysis](https://saumyadeep-gain.onrender.com/retention.html) · [Standalone modelling code](https://github.com/saumyadeepgain/feature-prioritization-engine/tree/main/studies/retention)
+
+The UK retail segmentation describes past purchases. The Olist analysis tests repeat-order prediction at a later cutoff. OfferLab evaluates email policy on a separate randomized dataset. Each page keeps its own population and outcome definition.
+
 **Which customers are worth inviting back?** On the UCI Online Retail workbook, a two-group model separates frequent recent buyers from a larger group that has gone much longer between orders.
 
 [Run the analysis](#reproduce-the-analysis) · [Python pipeline](rfm_segmentation.py) · [Cluster selection](docs/silhouette_scores.png) · [Exploratory notebook](RFM_Segmentation.ipynb)
